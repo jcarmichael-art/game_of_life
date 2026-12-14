@@ -64,9 +64,9 @@ class Neighborhood_Mixin:
         elif row == self.height:
             neighbors.append(self.board_matrix[row][col-1])    
             neighbors.append(self.board_matrix[row][col+1])
-            neighbors.append(self.board_matrix[row][col-1])
-            neighbors.append(self.board_matrix[row][col])
-            neighbors.append(self.board_matrix[row][col+1])
+            neighbors.append(self.board_matrix[row-1][col-1])
+            neighbors.append(self.board_matrix[row-1][col])
+            neighbors.append(self.board_matrix[row-1][col+1])
             return neighbors
         elif col == 0:
             neighbors.append(self.board_matrix[row-1][col])    
