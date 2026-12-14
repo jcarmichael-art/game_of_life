@@ -57,7 +57,7 @@ empty_pattern = [
 
 class Board(Next_Generation_Mixin):
     '''the central object that ties all logic together'''
-    def __init__(self, board):
+    def __init__(self, board: list[list]) -> None:
         self.height = len(board) -1
         self.width = len(board[0]) -1
 
